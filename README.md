@@ -53,19 +53,19 @@ Quiz Master allows users to test their knowledge across multiple categories thro
 
 ### Home Screen
 
-![Home Screen](screenshots/home.png)
+![Home Screen](screensots/home.png)
 
 ### Quiz Interface
 
-![Quiz Interface](screenshots/quiz.png)
+![Quiz Interface](screensots/quiz.png)
 
 ### Answer Selection
 
-![Answer Selection](screenshots/answer.png)
+![Answer Selection](screensots/answer.png)
 
 ### Result Screen
 
-![Result Screen](screenshots/result.png)
+![Result Screen](screensots/result.png)
 
 ---
 
@@ -90,10 +90,10 @@ https://riya-builds.github.io/quiz-master/
 quiz-master/
 │
 ├── screenshots/
-│   ├── home-screen.png
-│   ├── quiz-screen.png
-│   ├── answer-screen.png
-│   └── result-screen.png
+│   ├── home.png
+│   ├── quiz.png
+│   ├── answer.png
+│   └── result.png
 │
 ├── index.html
 ├── style.css
