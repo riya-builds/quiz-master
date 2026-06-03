@@ -53,19 +53,19 @@ Quiz Master allows users to test their knowledge across multiple categories thro
 
 ### Home Screen
 
-![Home Screen](screensots/home.png)
+![Home Screen](screensorts/home.png)
 
 ### Quiz Interface
 
-![Quiz Interface](screensots/quiz.png)
+![Quiz Interface](screensorts/quiz.png)
 
 ### Answer Selection
 
-![Answer Selection](screensots/answer.png)
+![Answer Selection](screensorts/answer.png)
 
 ### Result Screen
 
-![Result Screen](screensots/result.png)
+![Result Screen](screensorts/result.png)
 
 ---
 
