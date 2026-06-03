@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizVerse</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+
+        <!-- Home Screen -->
+        <div id="home-screen">
+
+            <div class="top-bar">
+                <button id="theme-btn">🌙</button>
+            </div>
+
+            <h1>QuizVerse</h1>
+            <p class="subtitle">Test Your Knowledge Across Categories</p>
+
+            <div class="high-score">
+                🏆 High Score:
+                <span id="high-score">0</span>
+            </div>
+
+            <div class="category-grid">
+
+                <button class="category-btn" data-category="science">
+                    🧪 Science
+                </button>
+
+                <button class="category-btn" data-category="maths">
+                    🧮 Mathematics
+                </button>
+
+                <button class="category-btn" data-category="technology">
+                    💻 Technology
+                </button>
+
+                <button class="category-btn" data-category="history">
+                    🏛️ History
+                </button>
+
+                <button class="category-btn" data-category="sports">
+                    ⚽ Sports
+                </button>
+
+            </div>
+
+        </div>
+
+        <!-- Quiz Screen -->
+        <div id="quiz-screen" class="hidden">
+
+            <div class="quiz-header">
+
+                <div id="question-count">
+                    Question 1/10
+                </div>
+
+                <div id="timer">
+                    ⏳ 15s
+                </div>
+
+            </div>
+
+            <div class="progress-container">
+                <div id="progress-bar"></div>
+            </div>
+
+            <h2 id="question-text">
+                Question Text Here
+            </h2>
+
+            <div id="options-container">
+
+            </div>
+
+            <button id="next-btn">
+                Next Question →
+            </button>
+
+        </div>
+
+        <!-- Result Screen -->
+        <div id="result-screen" class="hidden">
+
+            <h1>Quiz Finished 🎉</h1>
+
+            <h2 id="final-score">
+                Score: 0/10
+            </h2>
+
+            <h3 id="percentage">
+                0%
+            </h3>
+
+            <p id="performance-message">
+
+            </p>
+
+            <button id="restart-btn">
+                Play Again
+            </button>
+
+        </div>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
